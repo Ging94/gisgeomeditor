@@ -1,0 +1,14 @@
+venv/
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.geojson
+dist/
+build/
+
